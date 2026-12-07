@@ -72,6 +72,7 @@ public static class Comparer
         Cmp("GPU driver", baseline.Inventory.Gpus.FirstOrDefault()?.Driver, current.Inventory.Gpus.FirstOrDefault()?.Driver);
         Cmp("GPU", baseline.Inventory.Gpus.FirstOrDefault()?.Name, current.Inventory.Gpus.FirstOrDefault()?.Name);
         Cmp("VM size", baseline.Inventory.AzureVmSize, current.Inventory.AzureVmSize);
+        Cmp("Azure region", baseline.Inventory.AzureRegion, current.Inventory.AzureRegion);
         Cmp("vCPU", baseline.Inventory.LogicalCpus.ToString(), current.Inventory.LogicalCpus.ToString());
         foreach (var k in baseline.RdpConfig.Keys.Union(current.RdpConfig.Keys).OrderBy(x => x))
             Cmp($"Policy {k}", baseline.RdpConfig.GetValueOrDefault(k)?.ToString(), current.RdpConfig.GetValueOrDefault(k)?.ToString());

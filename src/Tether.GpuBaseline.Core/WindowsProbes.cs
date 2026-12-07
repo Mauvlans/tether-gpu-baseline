@@ -62,7 +62,8 @@ public static class WindowsProbes
             var catalog = await DriverCatalog.FetchAsync(ct);
             inv.NvidiaDriver = catalog is null ? new DriverStatus(installed, null, null, false) : DriverCatalog.Evaluate(installed, catalog);
         }
-        inv.AzureVmSize = await ImdsVmSizeAsync(ct);
+        inv.AzureVmSize = await ImdsTextAsync("vmSize", ct);
+        inv.AzureRegion = await ImdsTextAsync("location", ct);
         return inv;
     }
 
@@ -87,12 +88,12 @@ public static class WindowsProbes
         catch { return null; }
     }
 
-    static async Task<string?> ImdsVmSizeAsync(CancellationToken ct)
+    static async Task<string?> ImdsTextAsync(string field, CancellationToken ct)
     {
         try
         {
             using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(3) };
-            using var req = new HttpRequestMessage(HttpMethod.Get, "http://169.254.169.254/metadata/instance/compute/vmSize?api-version=2021-02-01&format=text");
+            using var req = new HttpRequestMessage(HttpMethod.Get, $"http://169.254.169.254/metadata/instance/compute/{field}?api-version=2021-02-01&format=text");
             req.Headers.Add("Metadata", "true");
             var resp = await http.SendAsync(req, ct);
             return resp.IsSuccessStatusCode ? (await resp.Content.ReadAsStringAsync(ct)).Trim() : null;

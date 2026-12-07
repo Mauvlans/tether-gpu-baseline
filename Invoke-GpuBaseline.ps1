@@ -148,17 +148,17 @@ if ($nvPath) {
 $platform = 'Unknown'
 if (Get-Service -Name RDAgentBootLoader -ErrorAction SilentlyContinue) { $platform = 'AVD' }
 if ((Get-Service -Name 'WindowsCloudPC*' -ErrorAction SilentlyContinue) -or (Test-Path 'HKLM:\SOFTWARE\Microsoft\Windows365')) { $platform = 'Windows 365' }
-try { $vmSize = (Invoke-RestMethod -Headers @{Metadata='true'} -Uri 'http://169.254.169.254/metadata/instance/compute?api-version=2021-02-01' -TimeoutSec 3).vmSize } catch { $vmSize = $null }
+try { $imds = Invoke-RestMethod -Headers @{Metadata='true'} -Uri 'http://169.254.169.254/metadata/instance/compute?api-version=2021-02-01' -TimeoutSec 3; $vmSize = $imds.vmSize; $region = $imds.location } catch { $vmSize = $null; $region = $null }
 
 $result.inventory = [ordered]@{
-    computer = $env:COMPUTERNAME; platform = $platform; azureVmSize = $vmSize
+    computer = $env:COMPUTERNAME; platform = $platform; azureVmSize = $vmSize; azureRegion = $region
     os = "$($os.Caption) $($os.Version)"; cpu = $cpu.Name.Trim(); logicalCpus = $cs.NumberOfLogicalProcessors
     ramGB = [math]::Round($cs.TotalPhysicalMemory / 1GB, 1)
     gpus = @($gpus | ForEach-Object { [ordered]@{ name = $_.Name; driver = $_.DriverVersion; driverDate = "$($_.DriverDate)"; status = $_.Status } })
     nvidiaSmi = $nvsmi
     sessionName = $env:SESSIONNAME
 }
-Add-Finding INFO 'Platform' ("{0}, size {1}, {2} vCPU / {3} GB" -f $platform, $(if ($vmSize) { $vmSize } else { 'n/a (IMDS blocked)' }), $cs.NumberOfLogicalProcessors, $result.inventory.ramGB)
+Add-Finding INFO 'Platform' ("{0}, size {1}, region {4}, {2} vCPU / {3} GB" -f $platform, $(if ($vmSize) { $vmSize } else { 'n/a (IMDS blocked)' }), $cs.NumberOfLogicalProcessors, $result.inventory.ramGB, $(if ($region) { $region } else { 'n/a' }))
 if ($gpus.Count -eq 0) { Add-Finding FAIL 'GPU' 'No hardware GPU visible (only basic/remote display adapters).' 'Check SKU is GPU-enabled and the GPU driver extension/driver is installed.' }
 else { foreach ($g in $gpus) { $st = 'PASS'; if ($g.Status -ne 'OK') { $st = 'WARN' }; Add-Finding $st 'GPU' ("{0} driver {1} status {2}" -f $g.Name, $g.DriverVersion, $g.Status) } }
 if ($nvsmi) { Add-Finding INFO 'nvidia-smi' $nvsmi }
@@ -317,7 +317,7 @@ td,th{border:1px solid #ddd;padding:6px 10px;text-align:left;font-size:13px}th{b
 </style></head><body><h1>Tether GPU Baseline</h1><p><b>$(& $enc $Label)</b> &middot; $Mode profile &middot; $($result.startedUtc) UTC</p>
 "@)
 [void]$h.Append('<h2>System</h2><table>')
-foreach ($k in 'platform','azureVmSize','os','cpu','logicalCpus','ramGB','nvidiaSmi','sessionName') { [void]$h.Append("<tr><th>$k</th><td>$(& $enc $result.inventory[$k])</td></tr>") }
+foreach ($k in 'platform','azureVmSize','azureRegion','os','cpu','logicalCpus','ramGB','nvidiaSmi','sessionName') { [void]$h.Append("<tr><th>$k</th><td>$(& $enc $result.inventory[$k])</td></tr>") }
 foreach ($g in $result.inventory.gpus) { [void]$h.Append("<tr><th>GPU</th><td>$(& $enc $g.name) &middot; driver $(& $enc $g.driver)</td></tr>") }
 [void]$h.Append('</table><h2>Findings</h2><table><tr><th>Status</th><th>Area</th><th>Detail</th><th>Fix</th></tr>')
 foreach ($f in $result.findings) { [void]$h.Append("<tr><td class='$($f.status)'>$($f.status)</td><td>$(& $enc $f.area)</td><td>$(& $enc $f.message)</td><td>$(& $enc $f.fix)</td></tr>") }

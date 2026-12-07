@@ -63,7 +63,7 @@ public sealed class BaselineRunner
         var (cw, ctext) = WindowsProbes.LatestCodecEvent();
         _r.Inventory.CodecProfile = VideoConfig.ParseCodecProfile(ctext);
         _r.Inventory.CodecEventTime = cw is null ? null : new DateTimeOffset(cw.Value);
-        Add(new Finding(Status.INFO, "Platform", $"{_r.Inventory.Platform}, size {_r.Inventory.AzureVmSize ?? "n/a"}, {_r.Inventory.LogicalCpus} vCPU / {_r.Inventory.RamGB} GB"));
+        Add(new Finding(Status.INFO, "Platform", $"{_r.Inventory.Platform}, size {_r.Inventory.AzureVmSize ?? "n/a"}, region {_r.Inventory.AzureRegion ?? "n/a"}, {_r.Inventory.LogicalCpus} vCPU / {_r.Inventory.RamGB} GB"));
 
         int idle = _o.Mode == RunMode.Quick ? 30 : 60;
         Step(1, $"{idle} s: leave the session idle");

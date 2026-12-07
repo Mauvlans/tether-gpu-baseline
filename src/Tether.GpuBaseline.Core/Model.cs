@@ -28,6 +28,8 @@ public sealed class Inventory
     public string Computer { get; set; } = "";
     public string Platform { get; set; } = "Unknown";
     public string? AzureVmSize { get; set; }
+    /// <summary>Azure region from IMDS compute/location, e.g. westus3.</summary>
+    public string? AzureRegion { get; set; }
     public string Os { get; set; } = "";
     public string Cpu { get; set; } = "";
     public int LogicalCpus { get; set; }

@@ -82,7 +82,7 @@ public partial class MainWindow : Window
                             .Where(f => f.RuleId is "GPU-001" or "GPU-002" or "GPU-003" or "GPU-008" or "SES-001" or "VID-001" or "VID-002" or "VID-003" or "VID-004").ToList();
         InvCards.Children.Clear();
         InvCards.Children.Add(Card("PLATFORM", _inv.Platform, _inv.SessionName ?? ""));
-        InvCards.Children.Add(Card("SIZE", $"{_inv.LogicalCpus} vCPU / {_inv.RamGB} GB", _inv.AzureVmSize ?? "Azure size not exposed"));
+        InvCards.Children.Add(Card("SIZE", $"{_inv.LogicalCpus} vCPU / {_inv.RamGB} GB", (_inv.AzureVmSize ?? "Azure size not exposed") + (_inv.AzureRegion is null ? "" : $" · {_inv.AzureRegion}")));
         var g = _inv.Gpus.FirstOrDefault();
         var ds = _inv.NvidiaDriver;
         string drv = ds?.Installed is { } iv ? $"Driver {iv:0.00}" + (ds.InstalledVgpu is null ? "" : $" · vGPU {ds.InstalledVgpu}") : $"Driver {g?.Driver}";

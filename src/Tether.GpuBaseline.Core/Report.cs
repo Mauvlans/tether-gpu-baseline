@@ -53,7 +53,7 @@ body{font-family:"Segoe UI",Arial,sans-serif;margin:28px;max-width:1100px}h1{mar
         sb.Append("</div>");
 
         sb.Append("<h2>System</h2><table>");
-        Row(sb, "Computer", host); Row(sb, "Platform", inv.Platform); Row(sb, "Azure VM size", inv.AzureVmSize ?? "n/a");
+        Row(sb, "Computer", host); Row(sb, "Platform", inv.Platform); Row(sb, "Azure VM size", inv.AzureVmSize ?? "n/a"); Row(sb, "Azure region", inv.AzureRegion ?? "n/a");
         Row(sb, "OS", inv.Os); Row(sb, "CPU", $"{inv.Cpu} · {inv.LogicalCpus} logical"); Row(sb, "RAM", $"{inv.RamGB} GB");
         foreach (var g in inv.Gpus) Row(sb, "GPU", $"{g.Name} · driver {g.Driver}");
         if (inv.NvidiaSmi is not null) Row(sb, "nvidia-smi", inv.NvidiaSmi);
