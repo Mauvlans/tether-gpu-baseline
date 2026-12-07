@@ -1,0 +1,884 @@
+{
+  "schema": "gpu-baseline/1",
+  "label": "cpc-standard",
+  "profile": "Full",
+  "tool": "tether-gpu-baseline",
+  "toolVersion": "1.0.0.0",
+  "startedUtc": "2026-12-06T20:25:03.5292738+00:00",
+  "finishedUtc": "2026-12-06T20:37:25.9201791+00:00",
+  "inventory": {
+    "computer": "cpc-standard",
+    "platform": "Windows 365",
+    "azureVmSize": "Standard_NV12ads_A10_v5",
+    "os": "Microsoft Windows 11 Enterprise 10.0.26200",
+    "cpu": "AMD EPYC 74F3 24-Core Processor",
+    "logicalCpus": 12,
+    "ramGB": 109.9,
+    "gpus": [
+      {
+        "name": "NVIDIA A10-8Q",
+        "driver": "32.0.15.9686",
+        "driverDate": "20260710000000.000000-000",
+        "status": "OK"
+      }
+    ],
+    "sessionName": "rdp-sxs260828650#0",
+    "nvidiaDriver": {
+      "installed": 596.86,
+      "installedVgpu": "20.2",
+      "latest": {
+        "version": 596.86,
+        "vgpuVersion": "20.2",
+        "downloadUrl": "https://go.microsoft.com/fwlink/?linkid=874181",
+        "supportedOs": "Windows Server 2022, Windows Server 2025, Windows 10 22H2, Windows 11 22H2, Windows 11 23H2, Windows 11 24H2, Windows 11 25H2"
+      },
+      "updateAvailable": false
+    },
+    "codecProfile": "Hevc420Profile",
+    "codecEventTime": "2026-12-06T13:24:25.0471411-07:00"
+  },
+  "rdpConfig": {
+    "bEnumerateHWBeforeSW": 1,
+    "AVC444ModePreferred": 1,
+    "AVCHardwareEncodePreferred": 1,
+    "HEVCHardwareEncodePreferred": 1,
+    "fEnableRemoteFXAdvancedRemoteApp": null,
+    "MaxCompressionLevel": null
+  },
+  "findings": [
+    {
+      "status": "INFO",
+      "area": "Platform",
+      "message": "Windows 365, size Standard_NV12ads_A10_v5, 12 vCPU / 109.9 GB",
+      "fix": ""
+    },
+    {
+      "status": "INFO",
+      "area": "Storage",
+      "message": "Random 4K 70/30 R/W: 7,884 IOPS, 30.8 MB/s, avg 3.42 ms",
+      "fix": ""
+    },
+    {
+      "status": "INFO",
+      "area": "Storage",
+      "message": "Sequential 1M read: 490 IOPS, 490.2 MB/s, avg 16.32 ms",
+      "fix": ""
+    },
+    {
+      "status": "INFO",
+      "area": "Render",
+      "message": "nvidia-smi during OPTIX render: GPU util avg 31.1% max 100%, memory max 7151 MiB, Blender listed as GPU compute app: yes",
+      "fix": ""
+    },
+    {
+      "status": "INFO",
+      "area": "Render",
+      "message": "Cycles (OPTIX): BLENDER: 00:00.984  cycles           | CUDA: Found precompiled kernels",
+      "fix": ""
+    },
+    {
+      "status": "INFO",
+      "area": "Render",
+      "message": "Cycles (OPTIX): BLENDER: 00:01.359  cycles           | Device has compute preemption or is not used for display.",
+      "fix": ""
+    },
+    {
+      "status": "INFO",
+      "area": "Render",
+      "message": "Cycles (OPTIX): BLENDER: 00:01.359  cycles           | Added device \u0022NVIDIA A10-8Q\u0022 with id \u0022CUDA_NVIDIA A10-8Q_0002:00:00\u0022.",
+      "fix": ""
+    },
+    {
+      "status": "INFO",
+      "area": "Render",
+      "message": "Cycles (OPTIX): BLENDER: 00:01.359  cycles           | Device with id \u0022CUDA_NVIDIA A10-8Q_0002:00:00\u0022 supports OpenImageDenoise.",
+      "fix": ""
+    },
+    {
+      "status": "INFO",
+      "area": "Render",
+      "message": "Cycles (OPTIX): BLENDER: 00:01.375  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library",
+      "fix": ""
+    },
+    {
+      "status": "INFO",
+      "area": "Render",
+      "message": "Cycles (OPTIX): BLENDER: 00:02.781  cycles           | OptiX: Loading module from C:\\Users\\user\\AppData\\Local\\blender-benchmark-launcher\\blender-versions\\3ac567a6\\blender-5.3.0-windows-x64\\5.3\\scripts\\addons_core\\cycles\\lib/kernel_optix.ptx.zst",
+      "fix": ""
+    },
+    {
+      "status": "INFO",
+      "area": "Render",
+      "message": "Cycles (OPTIX): BLENDER: 00:02.781  cycles           | OptiX: Creating modules.",
+      "fix": ""
+    },
+    {
+      "status": "INFO",
+      "area": "Render",
+      "message": "Cycles (OPTIX): BLENDER: 00:02.797  cycles           | OptiX: modules created in 0.0077125 seconds.",
+      "fix": ""
+    },
+    {
+      "status": "ERROR",
+      "area": "Render",
+      "message": "Blender benchmark failed: Blender benchmark returned no JSON (see blender-\u003Cdevice\u003E.log in the run folder)",
+      "fix": ""
+    },
+    {
+      "status": "PASS",
+      "area": "GPU",
+      "message": "NVIDIA A10-8Q driver 32.0.15.9686 status OK",
+      "fix": "",
+      "ruleId": "GPU-001",
+      "docLink": "https://learn.microsoft.com/azure/virtual-desktop/graphics-enable-gpu-acceleration"
+    },
+    {
+      "status": "PASS",
+      "area": "GPU rendering",
+      "message": "Hardware graphics adapter policy enabled.",
+      "fix": "",
+      "ruleId": "GPU-002",
+      "docLink": "https://learn.microsoft.com/azure/virtual-desktop/graphics-enable-gpu-acceleration"
+    },
+    {
+      "status": "PASS",
+      "area": "Hardware encode",
+      "message": "GPU (hardware) H.264/AVC encode preferred.",
+      "fix": "",
+      "ruleId": "GPU-003",
+      "docLink": "https://learn.microsoft.com/azure/virtual-desktop/graphics-enable-gpu-acceleration"
+    },
+    {
+      "status": "PASS",
+      "area": "GPU driver",
+      "message": "Installed 596.86 (vGPU 20.2) is the latest Azure GRID driver.",
+      "fix": "",
+      "ruleId": "GPU-008",
+      "docLink": "https://learn.microsoft.com/windows-365/enterprise/gpu-cloud-pc"
+    },
+    {
+      "status": "INFO",
+      "area": "Video config",
+      "message": "Custom video policy mix (doesn\u0027t match a standard profile): bEnumerateHWBeforeSW=1, AVCHardwareEncodePreferred=1, AVC444ModePreferred=1, HEVCHardwareEncodePreferred=1",
+      "fix": "",
+      "ruleId": "VID-001",
+      "docLink": "https://learn.microsoft.com/azure/virtual-desktop/graphics-enable-gpu-acceleration"
+    },
+    {
+      "status": "INFO",
+      "area": "Video config",
+      "message": "HEVC and AVC 4:4:4 are both enabled. When HEVC is used, colour falls back to 4:2:0, so the 4:4:4 setting only applies to clients without HEVC. HEVC 4:4:4 isn\u0027t available over RDP.",
+      "fix": "",
+      "ruleId": "VID-002",
+      "docLink": "https://learn.microsoft.com/azure/virtual-desktop/graphics-enable-gpu-acceleration"
+    },
+    {
+      "status": "PASS",
+      "area": "Codec in use",
+      "message": "Session encoder profile: Hevc420Profile (RdpCoreCDV event 162).",
+      "fix": "",
+      "ruleId": "VID-004",
+      "docLink": "https://learn.microsoft.com/azure/virtual-desktop/graphics-enable-gpu-acceleration"
+    },
+    {
+      "status": "PASS",
+      "area": "Display load",
+      "message": "colour-sweep: 36.04 fps delivered (p95 37.63), GPU video encoder avg 34.25%.",
+      "fix": "",
+      "ruleId": "DSP-001",
+      "docLink": "https://learn.microsoft.com/azure/virtual-desktop/remotefx-graphics-performance-counters"
+    },
+    {
+      "status": "PASS",
+      "area": "Display load",
+      "message": "motion: 38.67 fps delivered (p95 40.02), GPU video encoder avg 38.26%.",
+      "fix": "",
+      "ruleId": "DSP-001",
+      "docLink": "https://learn.microsoft.com/azure/virtual-desktop/remotefx-graphics-performance-counters"
+    },
+    {
+      "status": "PASS",
+      "area": "Display load",
+      "message": "text-scroll: 47.81 fps delivered (p95 53.14), GPU video encoder avg 47.4%.",
+      "fix": "",
+      "ruleId": "DSP-001",
+      "docLink": "https://learn.microsoft.com/azure/virtual-desktop/remotefx-graphics-performance-counters"
+    },
+    {
+      "status": "WARN",
+      "area": "Protocol",
+      "message": "blender-OPTIX: p95 encode time 89 ms (\u003E33 ms limits you below 30 fps).",
+      "fix": "Confirm hardware encode; check GPU VideoEncode utilisation.",
+      "ruleId": "PRO-001",
+      "docLink": "https://learn.microsoft.com/azure/virtual-desktop/remotefx-graphics-performance-counters"
+    },
+    {
+      "status": "PASS",
+      "area": "Transport",
+      "message": "UDP (RDP Shortpath) in use, RTT avg 12.32 ms",
+      "fix": "",
+      "ruleId": "NET-001",
+      "docLink": "https://learn.microsoft.com/azure/virtual-desktop/rdp-shortpath"
+    }
+  ],
+  "benchmarks": {
+    "storage": {
+      "Random 4K 70/30 R/W": {
+        "iops": 7884,
+        "MBps": 30.8,
+        "avgLatencyMs": 3.42,
+        "p99LatencyMs": 46.54
+      },
+      "Sequential 1M read": {
+        "iops": 490,
+        "MBps": 490.2,
+        "avgLatencyMs": 16.32,
+        "p99LatencyMs": 44.35
+      }
+    },
+    "blender": {},
+    "blenderVersion": "5.3.0"
+  },
+  "telemetry": {
+    "idle": {
+      "\\Processor(_Total)\\% Processor Time": {
+        "avg": 3.15,
+        "p95": 6.36,
+        "max": 13.72,
+        "samples": 40
+      },
+      "\\Memory()\\Available MBytes": {
+        "avg": 97558.7,
+        "p95": 97610,
+        "max": 97611,
+        "samples": 40
+      },
+      "\\GPU Engine(engtype_3D)\\Utilization Percentage": {
+        "avg": 1.27,
+        "p95": 7.19,
+        "max": 18.56,
+        "samples": 40
+      },
+      "\\GPU Engine(engtype_Copy)\\Utilization Percentage": {
+        "avg": 0.01,
+        "p95": 0.12,
+        "max": 0.2,
+        "samples": 40
+      },
+      "\\GPU Engine(engtype_VideoEncode)\\Utilization Percentage": {
+        "avg": 3.76,
+        "p95": 23.82,
+        "max": 44.69,
+        "samples": 40
+      },
+      "\\GPU Engine(engtype_VideoDecode)\\Utilization Percentage": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 40
+      },
+      "\\GPU Engine(engtype_Cuda)\\Utilization Percentage": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 40
+      },
+      "\\GPU Engine(engtype_OFA)\\Utilization Percentage": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 40
+      },
+      "\\GPU Engine(engtype_Graphics)\\Utilization Percentage": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 40
+      },
+      "\\GPU Engine(engtype_Compute)\\Utilization Percentage": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 40
+      },
+      "\\GPU Adapter Memory(adapter)\\Dedicated Usage": {
+        "avg": 2643027558.4,
+        "p95": 2644541440,
+        "max": 2645327872,
+        "samples": 40
+      },
+      "\\RemoteFX Graphics(session)\\Output Frames/Second": {
+        "avg": 2.28,
+        "p95": 23.3,
+        "max": 36,
+        "samples": 40
+      },
+      "\\RemoteFX Graphics(session)\\Input Frames/Second": {
+        "avg": 2.28,
+        "p95": 23.3,
+        "max": 36,
+        "samples": 40
+      },
+      "\\RemoteFX Graphics(session)\\Average Encoding Time": {
+        "avg": 29.85,
+        "p95": 33,
+        "max": 33,
+        "samples": 40
+      },
+      "\\RemoteFX Graphics(session)\\Frame Quality": {
+        "avg": 100,
+        "p95": 100,
+        "max": 100,
+        "samples": 40
+      },
+      "\\RemoteFX Graphics(session)\\Frames Skipped/Second - Insufficient Server Resources": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 40
+      },
+      "\\RemoteFX Graphics(session)\\Frames Skipped/Second - Insufficient Network Resources": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 40
+      },
+      "\\RemoteFX Graphics(session)\\Frames Skipped/Second - Insufficient Client Resources": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 40
+      },
+      "\\RemoteFX Network(session)\\Current TCP RTT": {
+        "avg": 400,
+        "p95": 400,
+        "max": 400,
+        "samples": 40
+      },
+      "\\RemoteFX Network(session)\\Current UDP RTT": {
+        "avg": 12.32,
+        "p95": 16,
+        "max": 16,
+        "samples": 40
+      },
+      "\\RemoteFX Network(session)\\Current UDP Bandwidth": {
+        "avg": 194356,
+        "p95": 194356,
+        "max": 194356,
+        "samples": 40
+      }
+    },
+    "display-colour-sweep": {
+      "\\Processor(_Total)\\% Processor Time": {
+        "avg": 14.8,
+        "p95": 17.71,
+        "max": 18.37,
+        "samples": 23
+      },
+      "\\Memory()\\Available MBytes": {
+        "avg": 97591.43,
+        "p95": 97603,
+        "max": 97611,
+        "samples": 23
+      },
+      "\\GPU Engine(engtype_3D)\\Utilization Percentage": {
+        "avg": 29.62,
+        "p95": 31.62,
+        "max": 32.39,
+        "samples": 23
+      },
+      "\\GPU Engine(engtype_Copy)\\Utilization Percentage": {
+        "avg": 0.03,
+        "p95": 0.05,
+        "max": 0.07,
+        "samples": 23
+      },
+      "\\GPU Engine(engtype_VideoEncode)\\Utilization Percentage": {
+        "avg": 34.25,
+        "p95": 35.61,
+        "max": 38.03,
+        "samples": 23
+      },
+      "\\GPU Engine(engtype_VideoDecode)\\Utilization Percentage": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 23
+      },
+      "\\GPU Engine(engtype_Cuda)\\Utilization Percentage": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 23
+      },
+      "\\GPU Engine(engtype_OFA)\\Utilization Percentage": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 23
+      },
+      "\\GPU Engine(engtype_Graphics)\\Utilization Percentage": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 23
+      },
+      "\\GPU Engine(engtype_Compute)\\Utilization Percentage": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 23
+      },
+      "\\GPU Adapter Memory(adapter)\\Dedicated Usage": {
+        "avg": 2668578014.61,
+        "p95": 2669948928,
+        "max": 2669948928,
+        "samples": 23
+      },
+      "\\RemoteFX Graphics(session)\\Output Frames/Second": {
+        "avg": 36.04,
+        "p95": 37.63,
+        "max": 37.65,
+        "samples": 23
+      },
+      "\\RemoteFX Graphics(session)\\Input Frames/Second": {
+        "avg": 36.04,
+        "p95": 37.63,
+        "max": 37.65,
+        "samples": 23
+      },
+      "\\RemoteFX Graphics(session)\\Average Encoding Time": {
+        "avg": 14.04,
+        "p95": 15,
+        "max": 15,
+        "samples": 23
+      },
+      "\\RemoteFX Graphics(session)\\Frame Quality": {
+        "avg": 100,
+        "p95": 100,
+        "max": 100,
+        "samples": 23
+      },
+      "\\RemoteFX Graphics(session)\\Frames Skipped/Second - Insufficient Server Resources": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 23
+      },
+      "\\RemoteFX Graphics(session)\\Frames Skipped/Second - Insufficient Network Resources": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 23
+      },
+      "\\RemoteFX Graphics(session)\\Frames Skipped/Second - Insufficient Client Resources": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 23
+      },
+      "\\RemoteFX Network(session)\\Current TCP RTT": {
+        "avg": 400,
+        "p95": 400,
+        "max": 400,
+        "samples": 23
+      },
+      "\\RemoteFX Network(session)\\Current UDP RTT": {
+        "avg": 10.57,
+        "p95": 11,
+        "max": 11,
+        "samples": 23
+      },
+      "\\RemoteFX Network(session)\\Current UDP Bandwidth": {
+        "avg": 194356,
+        "p95": 194356,
+        "max": 194356,
+        "samples": 23
+      }
+    },
+    "display-motion": {
+      "\\Processor(_Total)\\% Processor Time": {
+        "avg": 9.95,
+        "p95": 11.8,
+        "max": 14.56,
+        "samples": 23
+      },
+      "\\Memory()\\Available MBytes": {
+        "avg": 97729.65,
+        "p95": 97776,
+        "max": 97777,
+        "samples": 23
+      },
+      "\\GPU Engine(engtype_3D)\\Utilization Percentage": {
+        "avg": 21.61,
+        "p95": 22.5,
+        "max": 23,
+        "samples": 23
+      },
+      "\\GPU Engine(engtype_Copy)\\Utilization Percentage": {
+        "avg": 0.06,
+        "p95": 0.05,
+        "max": 0.68,
+        "samples": 23
+      },
+      "\\GPU Engine(engtype_VideoEncode)\\Utilization Percentage": {
+        "avg": 38.26,
+        "p95": 39.6,
+        "max": 40.06,
+        "samples": 23
+      },
+      "\\GPU Engine(engtype_VideoDecode)\\Utilization Percentage": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 23
+      },
+      "\\GPU Engine(engtype_Cuda)\\Utilization Percentage": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 23
+      },
+      "\\GPU Engine(engtype_OFA)\\Utilization Percentage": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 23
+      },
+      "\\GPU Engine(engtype_Graphics)\\Utilization Percentage": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 23
+      },
+      "\\GPU Engine(engtype_Compute)\\Utilization Percentage": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 23
+      },
+      "\\GPU Adapter Memory(adapter)\\Dedicated Usage": {
+        "avg": 2612535830.26,
+        "p95": 2669875200,
+        "max": 2669875200,
+        "samples": 23
+      },
+      "\\RemoteFX Graphics(session)\\Output Frames/Second": {
+        "avg": 38.67,
+        "p95": 40.02,
+        "max": 40.56,
+        "samples": 23
+      },
+      "\\RemoteFX Graphics(session)\\Input Frames/Second": {
+        "avg": 38.67,
+        "p95": 40.03,
+        "max": 40.56,
+        "samples": 23
+      },
+      "\\RemoteFX Graphics(session)\\Average Encoding Time": {
+        "avg": 12.57,
+        "p95": 16,
+        "max": 20,
+        "samples": 23
+      },
+      "\\RemoteFX Graphics(session)\\Frame Quality": {
+        "avg": 100,
+        "p95": 100,
+        "max": 100,
+        "samples": 23
+      },
+      "\\RemoteFX Graphics(session)\\Frames Skipped/Second - Insufficient Server Resources": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 23
+      },
+      "\\RemoteFX Graphics(session)\\Frames Skipped/Second - Insufficient Network Resources": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 23
+      },
+      "\\RemoteFX Graphics(session)\\Frames Skipped/Second - Insufficient Client Resources": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 23
+      },
+      "\\RemoteFX Network(session)\\Current TCP RTT": {
+        "avg": 400,
+        "p95": 400,
+        "max": 400,
+        "samples": 23
+      },
+      "\\RemoteFX Network(session)\\Current UDP RTT": {
+        "avg": 10.22,
+        "p95": 11,
+        "max": 11,
+        "samples": 23
+      },
+      "\\RemoteFX Network(session)\\Current UDP Bandwidth": {
+        "avg": 194356,
+        "p95": 194356,
+        "max": 194356,
+        "samples": 23
+      }
+    },
+    "display-text-scroll": {
+      "\\Processor(_Total)\\% Processor Time": {
+        "avg": 14.77,
+        "p95": 16.45,
+        "max": 19.28,
+        "samples": 23
+      },
+      "\\Memory()\\Available MBytes": {
+        "avg": 97752.61,
+        "p95": 97766,
+        "max": 97767,
+        "samples": 23
+      },
+      "\\GPU Engine(engtype_3D)\\Utilization Percentage": {
+        "avg": 16.15,
+        "p95": 17.44,
+        "max": 17.81,
+        "samples": 23
+      },
+      "\\GPU Engine(engtype_Copy)\\Utilization Percentage": {
+        "avg": 0.04,
+        "p95": 0.05,
+        "max": 0.18,
+        "samples": 23
+      },
+      "\\GPU Engine(engtype_VideoEncode)\\Utilization Percentage": {
+        "avg": 47.4,
+        "p95": 52.52,
+        "max": 52.66,
+        "samples": 23
+      },
+      "\\GPU Engine(engtype_VideoDecode)\\Utilization Percentage": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 23
+      },
+      "\\GPU Engine(engtype_Cuda)\\Utilization Percentage": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 23
+      },
+      "\\GPU Engine(engtype_Graphics)\\Utilization Percentage": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 23
+      },
+      "\\GPU Engine(engtype_Compute)\\Utilization Percentage": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 23
+      },
+      "\\GPU Engine(engtype_OFA)\\Utilization Percentage": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 23
+      },
+      "\\GPU Adapter Memory(adapter)\\Dedicated Usage": {
+        "avg": 2600923136,
+        "p95": 2600923136,
+        "max": 2600923136,
+        "samples": 23
+      },
+      "\\RemoteFX Graphics(session)\\Output Frames/Second": {
+        "avg": 47.81,
+        "p95": 53.14,
+        "max": 53.14,
+        "samples": 23
+      },
+      "\\RemoteFX Graphics(session)\\Input Frames/Second": {
+        "avg": 47.81,
+        "p95": 53.14,
+        "max": 53.14,
+        "samples": 23
+      },
+      "\\RemoteFX Graphics(session)\\Average Encoding Time": {
+        "avg": 12.22,
+        "p95": 15,
+        "max": 15,
+        "samples": 23
+      },
+      "\\RemoteFX Graphics(session)\\Frame Quality": {
+        "avg": 100,
+        "p95": 100,
+        "max": 100,
+        "samples": 23
+      },
+      "\\RemoteFX Graphics(session)\\Frames Skipped/Second - Insufficient Server Resources": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 23
+      },
+      "\\RemoteFX Graphics(session)\\Frames Skipped/Second - Insufficient Network Resources": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 23
+      },
+      "\\RemoteFX Graphics(session)\\Frames Skipped/Second - Insufficient Client Resources": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 23
+      },
+      "\\RemoteFX Network(session)\\Current TCP RTT": {
+        "avg": 400,
+        "p95": 400,
+        "max": 400,
+        "samples": 23
+      },
+      "\\RemoteFX Network(session)\\Current UDP RTT": {
+        "avg": 10,
+        "p95": 11,
+        "max": 12,
+        "samples": 23
+      },
+      "\\RemoteFX Network(session)\\Current UDP Bandwidth": {
+        "avg": 194356,
+        "p95": 194356,
+        "max": 194356,
+        "samples": 23
+      }
+    },
+    "blender-OPTIX": {
+      "\\Processor(_Total)\\% Processor Time": {
+        "avg": 14.49,
+        "p95": 23.81,
+        "max": 66.3,
+        "samples": 328
+      },
+      "\\Memory()\\Available MBytes": {
+        "avg": 92484.01,
+        "p95": 95918,
+        "max": 97620,
+        "samples": 328
+      },
+      "\\GPU Engine(engtype_3D)\\Utilization Percentage": {
+        "avg": 4.13,
+        "p95": 8.33,
+        "max": 508.73,
+        "samples": 328
+      },
+      "\\GPU Engine(engtype_Copy)\\Utilization Percentage": {
+        "avg": 0.48,
+        "p95": 1.4,
+        "max": 31.23,
+        "samples": 328
+      },
+      "\\GPU Engine(engtype_VideoEncode)\\Utilization Percentage": {
+        "avg": 0.64,
+        "p95": 1.36,
+        "max": 19.8,
+        "samples": 328
+      },
+      "\\GPU Engine(engtype_VideoDecode)\\Utilization Percentage": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 328
+      },
+      "\\GPU Engine(engtype_Cuda)\\Utilization Percentage": {
+        "avg": 43.78,
+        "p95": 417.66,
+        "max": 425,
+        "samples": 328
+      },
+      "\\GPU Engine(engtype_Graphics)\\Utilization Percentage": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 328
+      },
+      "\\GPU Engine(engtype_Compute)\\Utilization Percentage": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 328
+      },
+      "\\GPU Engine(engtype_OFA)\\Utilization Percentage": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 328
+      },
+      "\\GPU Adapter Memory(adapter)\\Dedicated Usage": {
+        "avg": 3695972114.73,
+        "p95": 7456280576,
+        "max": 7456325632,
+        "samples": 328
+      },
+      "\\RemoteFX Graphics(session)\\Output Frames/Second": {
+        "avg": 0.52,
+        "p95": 0.84,
+        "max": 19.98,
+        "samples": 328
+      },
+      "\\RemoteFX Graphics(session)\\Input Frames/Second": {
+        "avg": 0.52,
+        "p95": 0.84,
+        "max": 19.98,
+        "samples": 328
+      },
+      "\\RemoteFX Graphics(session)\\Average Encoding Time": {
+        "avg": 63.51,
+        "p95": 89,
+        "max": 134,
+        "samples": 328
+      },
+      "\\RemoteFX Graphics(session)\\Frame Quality": {
+        "avg": 100,
+        "p95": 100,
+        "max": 100,
+        "samples": 328
+      },
+      "\\RemoteFX Graphics(session)\\Frames Skipped/Second - Insufficient Server Resources": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 328
+      },
+      "\\RemoteFX Graphics(session)\\Frames Skipped/Second - Insufficient Network Resources": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 328
+      },
+      "\\RemoteFX Graphics(session)\\Frames Skipped/Second - Insufficient Client Resources": {
+        "avg": 0,
+        "p95": 0,
+        "max": 0,
+        "samples": 328
+      },
+      "\\RemoteFX Network(session)\\Current TCP RTT": {
+        "avg": 400,
+        "p95": 400,
+        "max": 400,
+        "samples": 328
+      },
+      "\\RemoteFX Network(session)\\Current UDP RTT": {
+        "avg": 21.25,
+        "p95": 33,
+        "max": 35,
+        "samples": 328
+      },
+      "\\RemoteFX Network(session)\\Current UDP Bandwidth": {
+        "avg": 194356,
+        "p95": 194356,
+        "max": 194356,
+        "samples": 328
+      }
+    }
+  }
+}

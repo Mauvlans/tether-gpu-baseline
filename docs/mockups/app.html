@@ -1,0 +1,210 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Tether GPU Baseline - mockup</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#1c1c1f;--panel:#26262b;--panel2:#2e2e34;--line:#3a3a42;--fg:#ececf1;--mut:#9a9aa6;--acc:#4cc2ff;--pass:#3fb950;--warn:#d29922;--fail:#f85149;--info:#58a6ff}
+body{font-family:"Segoe UI Variable","Segoe UI",system-ui,sans-serif;background:#111;color:var(--fg);font-size:13px}
+.win{width:1280px;margin:0 auto;background:var(--bg);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.title{height:34px;display:flex;align-items:center;padding:0 14px;gap:10px;background:#202024;font-size:12px;color:var(--mut)}
+.title b{color:var(--fg);font-weight:600}.pill{background:#3a2f12;color:#f0c060;border-radius:10px;padding:1px 8px;font-size:11px;margin-left:auto}
+.body{display:flex;min-height:760px}
+nav{width:210px;background:#202024;padding:10px 8px;border-right:1px solid var(--line)}
+nav a{display:flex;gap:10px;align-items:center;padding:9px 12px;border-radius:6px;color:var(--fg);text-decoration:none;margin-bottom:2px;cursor:pointer}
+nav a:hover{background:var(--panel)}nav a.on{background:var(--panel2);box-shadow:inset 3px 0 0 var(--acc)}
+nav .sep{height:1px;background:var(--line);margin:10px 4px}
+main{flex:1;padding:22px 26px;overflow:hidden}
+h1{font-size:22px;font-weight:600;margin-bottom:4px}h2{font-size:14px;font-weight:600;margin:18px 0 8px}.sub{color:var(--mut);margin-bottom:16px}
+.grid{display:grid;gap:12px}.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px}
+.card .k{color:var(--mut);font-size:11px;text-transform:uppercase;letter-spacing:.04em}.card .v{font-size:20px;font-weight:600;margin-top:4px}.card .d{color:var(--mut);font-size:12px;margin-top:2px}
+.tag{display:inline-block;min-width:46px;text-align:center;font-size:11px;font-weight:700;border-radius:4px;padding:2px 6px;color:#000}
+.PASS{background:var(--pass)}.WARN{background:var(--warn)}.FAIL{background:var(--fail);color:#fff}.INFO{background:var(--info)}.SKIP{background:#666;color:#fff}
+table{width:100%;border-collapse:collapse}td,th{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{color:var(--mut);font-weight:500;font-size:12px}
+tr:hover td{background:#2a2a30}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border-radius:6px;border:1px solid var(--line);background:var(--panel2);color:var(--fg);cursor:pointer;font:inherit}
+.btn.p{background:var(--acc);border-color:var(--acc);color:#002236;font-weight:600}.btn:hover{filter:brightness(1.1)}
+.mode{cursor:pointer;border:2px solid var(--line)}.mode.on{border-color:var(--acc);background:#1f2f3a}
+.bar{height:6px;background:var(--panel2);border-radius:3px;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc)}
+.good{color:var(--pass);font-weight:600}.bad{color:var(--fail);font-weight:600}.mut{color:var(--mut)}
+.chart{height:120px;position:relative;background:linear-gradient(var(--line) 1px,transparent 1px) 0 0/100% 30px}
+svg{display:block}
+a.src{color:var(--acc);text-decoration:none}a.src:hover{text-decoration:underline}
+.screen{display:none}.screen.on{display:block}
+.fix{color:var(--mut);font-size:12px;margin-top:3px}.fix a{color:var(--acc)}
+.step{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}.step .n{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:11px;background:var(--panel2)}
+.step.done .n{background:var(--pass);color:#000}.step.run .n{background:var(--acc);color:#000}
+.paper{background:#fff;color:#222;border-radius:4px;padding:28px 34px;width:640px;box-shadow:0 4px 30px #0008;font-size:11.5px}
+.paper h3{font-size:18px;margin-bottom:2px}.paper table td,.paper table th{border-bottom:1px solid #ddd;padding:5px 6px;color:#222}.paper th{color:#666}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}.seg span{padding:6px 12px;cursor:pointer}.seg span.on{background:var(--panel2);color:var(--acc)}
+</style></head><body>
+<div class="win">
+<div class="title"><b>Tether GPU Baseline</b> for Windows 365 &amp; Azure Virtual Desktop · v0.1 <span class="pill">MOCKUP · sample data</span></div>
+<div class="body">
+<nav>
+ <a data-s="home" class="on">🏠 Overview</a>
+ <a data-s="run">▶ Run baseline</a>
+ <a data-s="results">📊 Results</a>
+ <a data-s="compare">⇄ Compare</a>
+ <a data-s="history">🕘 History</a>
+ <div class="sep"></div>
+ <a data-s="export">⤓ Export report</a>
+ <a data-s="sources">📚 Sources &amp; credits</a>
+</nav>
+<main>
+
+<!-- OVERVIEW -->
+<section class="screen on" id="home">
+ <h1>This session</h1><div class="sub">Detected automatically. No sign-in required. Nothing on this PC is changed.</div>
+ <div class="grid g4">
+  <div class="card"><div class="k">Platform</div><div class="v">Windows 365</div><div class="d">GPU Cloud PC · Enterprise</div></div>
+  <div class="card"><div class="k">Size</div><div class="v">16 vCPU / 110 GB</div><div class="d">Azure size hidden on W365</div></div>
+  <div class="card"><div class="k">GPU</div><div class="v">NVIDIA A10-8Q</div><div class="d">Driver 553.62 · 8 GB vGPU</div></div>
+  <div class="card"><div class="k">Connection</div><div class="v">UDP · 18 ms</div><div class="d">RDP Shortpath (public, STUN)</div></div>
+ </div>
+ <h2>Readiness checks</h2>
+ <div class="card" style="padding:0"><table>
+  <tr><th style="width:70px">Status</th><th style="width:170px">Area</th><th>Detail</th></tr>
+  <tr><td><span class="tag PASS">PASS</span></td><td>GPU visible</td><td>NVIDIA A10-8Q, status OK</td></tr>
+  <tr><td><span class="tag PASS">PASS</span></td><td>GPU rendering</td><td>Use hardware graphics adapters for all RDS sessions = Enabled</td></tr>
+  <tr><td><span class="tag WARN">WARN</span></td><td>Hardware encode</td><td>H.264/AVC hardware encoding not configured. Frames are encoded on CPU.<div class="fix">Fix: enable <i>Configure H.264/AVC hardware encoding for RDP connections</i> · <a href="#">Learn ↗</a></div></td></tr>
+  <tr><td><span class="tag INFO">INFO</span></td><td>AVC 444</td><td>Not preferred (4:2:0). Fine unless colour-critical CAD/text.</td></tr>
+  <tr><td><span class="tag PASS">PASS</span></td><td>Transport</td><td>UDP in use, TCP fallback not active</td></tr>
+ </table></div>
+ <div style="margin-top:18px;display:flex;gap:10px"><button class="btn p" data-go="run">▶ Run baseline</button><button class="btn" data-go="history">Open previous result…</button></div>
+</section>
+
+<!-- RUN -->
+<section class="screen" id="run">
+ <h1>Run baseline</h1><div class="sub">Keep this window in focus and don't use the session while tests run.</div>
+ <div class="grid g3" id="modes">
+  <div class="card mode"><b>Quick</b> · ~3 min<div class="d">Checks, idle protocol telemetry, storage</div></div>
+  <div class="card mode on"><b>Standard</b> · ~10 min<div class="d">Quick + Blender GPU &amp; CPU render</div></div>
+  <div class="card mode"><b>Full</b> · ~30 min<div class="d">All scenes, long storage, SPECviewperf if installed</div></div>
+ </div>
+ <div class="grid g2" style="margin-top:14px;grid-template-columns:340px 1fr">
+  <div class="card">
+   <div class="k" style="margin-bottom:6px">Label</div><div class="card" style="padding:8px;background:var(--panel2)">A10-8Q westus2 · driver 553.62</div>
+   <h2>Progress</h2>
+   <div class="step done"><span class="n">✓</span>Readiness checks</div>
+   <div class="step done"><span class="n">✓</span>Idle telemetry (60 s)</div>
+   <div class="step done"><span class="n">✓</span>Storage · DiskSpd</div>
+   <div class="step run"><span class="n">4</span>Render · Blender GPU (OptiX) <span class="mut" style="margin-left:auto">monster 62%</span></div>
+   <div class="step"><span class="n">5</span>Render · Blender CPU</div>
+   <div class="step"><span class="n">6</span>Report</div>
+   <div class="bar" style="margin-top:12px"><i style="width:58%"></i></div>
+   <div style="margin-top:14px;display:flex;gap:8px"><button class="btn">⏸ Pause</button><button class="btn">✕ Cancel</button></div>
+  </div>
+  <div class="grid g2">
+   <div class="card"><div class="k">GPU 3D utilisation</div><div class="v">97 %</div><svg class="chart" width="100%" height="110" viewBox="0 0 300 110" preserveAspectRatio="none"><polyline fill="none" stroke="#4cc2ff" stroke-width="2" points="0,100 20,98 40,60 60,12 80,8 100,6 120,9 140,5 160,7 180,4 200,6 220,5 240,8 260,4 280,5 300,4"/></svg></div>
+   <div class="card"><div class="k">Video encode utilisation</div><div class="v">0 %</div><div class="d" style="color:var(--warn)">⚠ Encoder idle: hardware encode not in use</div><svg class="chart" width="100%" height="90" viewBox="0 0 300 110" preserveAspectRatio="none"><polyline fill="none" stroke="#d29922" stroke-width="2" points="0,108 300,108"/></svg></div>
+   <div class="card"><div class="k">RDP encode time (p95)</div><div class="v">41 ms</div><div class="d" style="color:var(--fail)">Above the 33 ms needed for 30 fps</div><svg class="chart" width="100%" height="90" viewBox="0 0 300 110" preserveAspectRatio="none"><line x1="0" x2="300" y1="50" y2="50" stroke="#f85149" stroke-dasharray="4"/><polyline fill="none" stroke="#f85149" stroke-width="2" points="0,90 30,80 60,40 90,35 120,30 150,42 180,28 210,33 240,25 270,31 300,29"/></svg></div>
+   <div class="card"><div class="k">Frames skipped / s</div><div class="v">6.2 <span class="mut" style="font-size:12px">server</span> · 0.1 <span class="mut" style="font-size:12px">network</span></div><svg class="chart" width="100%" height="90" viewBox="0 0 300 110" preserveAspectRatio="none"><polyline fill="none" stroke="#f85149" stroke-width="2" points="0,108 40,100 80,70 120,60 160,64 200,58 240,62 280,55 300,60"/><polyline fill="none" stroke="#3fb950" stroke-width="2" points="0,108 300,107"/></svg></div>
+  </div>
+ </div>
+</section>
+
+<!-- RESULTS -->
+<section class="screen" id="results">
+ <div style="display:flex;align-items:end"><div><h1>Results · A10-8Q westus2</h1><div class="sub">Standard · 20 Nov 2026 14:12 MST · 9 min 48 s</div></div>
+ <div style="margin-left:auto;display:flex;gap:8px"><button class="btn" data-go="compare">⇄ Compare…</button><button class="btn p" data-go="export">⤓ Export</button></div></div>
+ <div class="grid g4">
+  <div class="card"><div class="k">GPU render (Blender)</div><div class="v">1,412</div><div class="d">samples/min · monster · OptiX</div></div>
+  <div class="card"><div class="k">CPU render (Blender)</div><div class="v">118</div><div class="d">samples/min · 16 vCPU</div></div>
+  <div class="card"><div class="k">Storage 4K random</div><div class="v">7,940 IOPS</div><div class="d">avg 3.9 ms · p99 11 ms</div></div>
+  <div class="card"><div class="k">Session experience</div><div class="v" style="color:var(--warn)">Degraded</div><div class="d">2 warnings · 0 failures</div></div>
+ </div>
+ <div style="margin:16px 0 8px;display:flex;align-items:center;gap:12px"><h2 style="margin:0">Findings</h2>
+  <div class="seg" id="flt"><span class="on" data-f="ALL">All 6</span><span data-f="WARN">Warnings 2</span><span data-f="PASS">Pass 3</span><span data-f="INFO">Info 1</span></div></div>
+ <div class="card" style="padding:0"><table id="ftab">
+  <tr><th style="width:70px">Status</th><th style="width:150px">Area</th><th>Finding</th><th style="width:200px">Evidence</th></tr>
+  <tr data-s="WARN"><td><span class="tag WARN">WARN</span></td><td>Protocol</td><td>p95 encode time 41 ms during GPU render: below 30 fps.<div class="fix">Likely cause: CPU encode (see Hardware encode). <a href="#">Learn ↗</a></div></td><td class="mut">RemoteFX Graphics · Avg Encoding Time</td></tr>
+  <tr data-s="WARN"><td><span class="tag WARN">WARN</span></td><td>Hardware encode</td><td>Video encoder 0% while frames changing.<div class="fix">Enable H.264/AVC hardware encoding policy. <a href="#">Learn ↗</a></div></td><td class="mut">GPU Engine · VideoEncode</td></tr>
+  <tr data-s="PASS"><td><span class="tag PASS">PASS</span></td><td>GPU</td><td>NVIDIA A10-8Q driver 553.62</td><td class="mut">WMI · nvidia-smi</td></tr>
+  <tr data-s="PASS"><td><span class="tag PASS">PASS</span></td><td>GPU rendering</td><td>Hardware adapter policy enabled</td><td class="mut">Policy registry</td></tr>
+  <tr data-s="PASS"><td><span class="tag PASS">PASS</span></td><td>Transport</td><td>UDP Shortpath, RTT avg 18 ms</td><td class="mut">RemoteFX Network</td></tr>
+  <tr data-s="INFO"><td><span class="tag INFO">INFO</span></td><td>Storage</td><td>Sequential 1M read 412 MB/s</td><td class="mut">DiskSpd</td></tr>
+ </table></div>
+ <h2>Telemetry during GPU render</h2>
+ <div class="card" style="padding:0"><table><tr><th>Counter</th><th>Avg</th><th>p95</th><th>Max</th></tr>
+ <tr><td>GPU 3D utilisation %</td><td>91</td><td>98</td><td>100</td></tr><tr><td>GPU dedicated memory (GB)</td><td>5.1</td><td>6.0</td><td>6.2</td></tr><tr><td>Output frames/s</td><td>24.0</td><td>30.0</td><td>30.0</td></tr><tr><td>Frames skipped/s, server</td><td>6.2</td><td>11.0</td><td>14.0</td></tr></table></div>
+</section>
+
+<!-- COMPARE -->
+<section class="screen" id="compare">
+ <h1>Compare</h1><div class="sub">Baseline <b>A10-8Q westus2 · driver 552.12</b> (12 Nov) vs <b>A10-8Q westus2 · driver 553.62</b> (today)</div>
+ <div class="card" style="padding:0"><table>
+  <tr><th>Metric</th><th>Baseline</th><th>Current</th><th>Change</th><th style="width:240px"></th></tr>
+  <tr><td>GPU render · samples/min</td><td>1,301</td><td>1,412</td><td class="good">+8.5 %</td><td><div class="bar"><i style="width:85%;background:var(--pass)"></i></div></td></tr>
+  <tr><td>CPU render · samples/min</td><td>121</td><td>118</td><td class="mut">−2.5 % <small>(within noise)</small></td><td><div class="bar"><i style="width:25%;background:#666"></i></div></td></tr>
+  <tr><td>Storage 4K IOPS</td><td>7,880</td><td>7,940</td><td class="mut">+0.8 %</td><td><div class="bar"><i style="width:8%;background:#666"></i></div></td></tr>
+  <tr><td>RDP encode p95 · ms <small class="mut">(lower is better)</small></td><td>22</td><td>41</td><td class="bad">+86 %</td><td><div class="bar"><i style="width:100%;background:var(--fail)"></i></div></td></tr>
+  <tr><td>Frames skipped/s · server</td><td>0.3</td><td>6.2</td><td class="bad">regressed</td><td><div class="bar"><i style="width:100%;background:var(--fail)"></i></div></td></tr>
+ </table></div>
+ <div class="card" style="margin-top:12px;border-color:var(--warn)"><b style="color:var(--warn)">What changed</b><div class="d" style="margin-top:4px">Policy <i>AVCHardwareEncodePreferred</i> was 1 in the baseline and is now not set. This matches the encode-time regression.</div></div>
+</section>
+
+<!-- HISTORY -->
+<section class="screen" id="history">
+ <h1>History</h1><div class="sub">Runs saved on this PC (%LOCALAPPDATA%\GpuBaseline). Import JSON from other machines to compare SKUs.</div>
+ <div style="margin-bottom:10px;display:flex;gap:8px"><button class="btn">⤒ Import JSON…</button><button class="btn">Filter: all platforms ▾</button></div>
+ <div class="card" style="padding:0"><table>
+  <tr><th>When ▾</th><th>Label</th><th>Platform</th><th>GPU</th><th>Mode</th><th>GPU render</th><th>Status</th></tr>
+  <tr><td>20 Nov 14:12</td><td>A10-8Q westus2 · 553.62</td><td>W365</td><td>A10-8Q</td><td>Standard</td><td>1,412</td><td><span class="tag WARN">2 WARN</span></td></tr>
+  <tr><td>12 Nov 09:40</td><td>A10-8Q westus2 · 552.12</td><td>W365</td><td>A10-8Q</td><td>Standard</td><td>1,301</td><td><span class="tag PASS">OK</span></td></tr>
+  <tr><td>10 Nov 16:05</td><td>NV12ads A10 · avd-pool-cad</td><td>AVD</td><td>A10-4Q</td><td>Full</td><td>702</td><td><span class="tag PASS">OK</span></td></tr>
+  <tr><td>08 Nov 11:22</td><td>NC4as T4 · avd-pool-ml</td><td>AVD</td><td>Tesla T4</td><td>Standard</td><td>988</td><td><span class="tag FAIL">1 FAIL</span></td></tr>
+ </table></div>
+</section>
+
+<!-- EXPORT -->
+<section class="screen" id="export">
+ <h1>Export report</h1><div class="sub">Preview matches the file exactly.</div>
+ <div style="display:flex;gap:22px">
+  <div style="width:300px">
+   <div class="card"><div class="k">Format</div>
+    <div style="margin:8px 0;display:grid;gap:6px"><label><input type="radio" name="f" checked> HTML (single file, opens anywhere)</label><label><input type="radio" name="f"> PDF</label><label><input type="radio" name="f"> JSON (re-import / compare)</label><label><input type="radio" name="f"> CSV (raw telemetry)</label></div>
+    <div class="k" style="margin-top:12px">Include</div>
+    <div style="margin:8px 0;display:grid;gap:6px"><label><input type="checkbox" checked> Summary &amp; findings</label><label><input type="checkbox" checked> Comparison vs baseline</label><label><input type="checkbox" checked> Telemetry tables</label><label><input type="checkbox"> Raw tool output (Blender/DiskSpd)</label><label><input type="checkbox" checked> Methodology &amp; sources</label><label><input type="checkbox"> Hide computer and user names</label></div>
+    <button class="btn p" style="width:100%;justify-content:center;margin-top:8px">⤓ Save report…</button>
+   </div>
+  </div>
+  <div class="paper">
+   <h3>GPU performance baseline</h3><div style="color:#666;margin-bottom:12px">A10-8Q westus2 · Windows 365 · Standard · 20 Nov 2026</div>
+   <table><tr><th>GPU render</th><th>CPU render</th><th>4K IOPS</th><th>Encode p95</th></tr><tr><td><b>1,412</b> <span style="color:#2e7d32">+8.5%</span></td><td>118</td><td>7,940</td><td><b style="color:#c62828">41 ms</b></td></tr></table>
+   <div style="margin:12px 0 4px;font-weight:600">Findings</div>
+   <table><tr><td><span class="tag WARN">WARN</span></td><td>Hardware H.264 encode not configured: encode 41 ms p95</td></tr><tr><td><span class="tag PASS">PASS</span></td><td>GPU rendering policy enabled; UDP Shortpath 18 ms</td></tr></table>
+   <div style="margin:12px 0 4px;font-weight:600">Methodology</div>
+   <div style="color:#555">Render: Blender Open Data benchmark 5.3.0 (monster). Storage: Microsoft DiskSpd, 4K random 70/30, QD8×4. Protocol: Windows RemoteFX Graphics/Network counters at 1 s.</div>
+   <div style="margin:12px 0 4px;font-weight:600">Sources</div>
+   <div style="color:#555">[1] learn.microsoft.com · GPU acceleration for AVD · [2] RemoteFX graphics counters · [3] opendata.blender.org · [4] github.com/microsoft/diskspd …</div>
+  </div>
+ </div>
+</section>
+
+<!-- SOURCES -->
+<section class="screen" id="sources">
+ <h1>Sources &amp; credits</h1><div class="sub">Tether GPU Baseline is built on public guidance and free community tools. Each link opens in your browser.</div>
+ <div class="card" style="padding:0"><table>
+  <tr><th style="width:230px">Source</th><th style="width:140px">Used for</th><th>Credit</th></tr>
+  <tr><td><a class="src" href="https://learn.microsoft.com/azure/virtual-desktop/graphics-enable-gpu-acceleration">Configure GPU acceleration ↗</a></td><td>Readiness checks</td><td>Microsoft Learn</td></tr>
+  <tr><td><a class="src" href="https://learn.microsoft.com/azure/virtual-desktop/remotefx-graphics-performance-counters">Diagnose graphics performance ↗</a></td><td>Protocol findings</td><td>Microsoft Learn</td></tr>
+  <tr><td><a class="src" href="https://learn.microsoft.com/azure/virtual-desktop/rdp-shortpath">RDP Shortpath ↗</a></td><td>Transport check</td><td>Microsoft Learn</td></tr>
+  <tr><td><a class="src" href="https://opendata.blender.org/">Blender Open Data ↗</a></td><td>Render score</td><td>Blender Foundation (GPL)</td></tr>
+  <tr><td><a class="src" href="https://github.com/microsoft/diskspd">DiskSpd ↗</a></td><td>Storage</td><td>Microsoft (MIT)</td></tr>
+  <tr><td><a class="src" href="https://github.com/GameTechDev/PresentMon">PresentMon ↗</a></td><td>App frame times</td><td>Intel GameTechDev (MIT)</td></tr>
+  <tr><td><a class="src" href="https://www.spec.org/gwpg/gpc.static/vp2020info.html">SPECviewperf 2020 ↗</a></td><td>Optional workstation score</td><td>SPEC/GWPG (not bundled)</td></tr>
+  <tr><td><a class="src" href="https://drtritsch.com/2025/09/16/AVDTechFest2025-BTritsch-PerfCounters-for-AVD-and-CPC.pdf">Perf counters for AVD &amp; Cloud PCs ↗</a></td><td>Counter selection</td><td>Benny Tritsch (community)</td></tr>
+  <tr><td><a class="src" href="https://rdanalyzer.com">Remote Display Analyzer ↗</a></td><td>Inspiration: live protocol view</td><td>Community tool</td></tr>
+  <tr><td><a class="src" href="https://github.com/JeremyMain/GPUProfiler">GPUProfiler ↗</a></td><td>Inspiration: vGPU telemetry</td><td>Jeremy Main (community)</td></tr>
+  <tr><td><a class="src" href="https://www.go-euc.com/">GO-EUC ↗</a></td><td>Test methodology</td><td>GO-EUC community research</td></tr>
+ </table></div>
+</section>
+
+</main></div></div>
+<script>
+function show(s){document.querySelectorAll('.screen').forEach(e=>e.classList.toggle('on',e.id==s));document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.s==s));location.hash=s}
+document.querySelectorAll('nav a').forEach(a=>a.onclick=()=>show(a.dataset.s));
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>show(b.dataset.go));
+document.querySelectorAll('#modes .mode').forEach(m=>m.onclick=()=>{document.querySelectorAll('#modes .mode').forEach(x=>x.classList.remove('on'));m.classList.add('on')});
+document.querySelectorAll('#flt span').forEach(sp=>sp.onclick=()=>{document.querySelectorAll('#flt span').forEach(x=>x.classList.remove('on'));sp.classList.add('on');document.querySelectorAll('#ftab tr[data-s]').forEach(r=>r.style.display=(sp.dataset.f=='ALL'||r.dataset.s==sp.dataset.f)?'':'none')});
+if(location.hash)show(location.hash.slice(1));
+</script></body></html>

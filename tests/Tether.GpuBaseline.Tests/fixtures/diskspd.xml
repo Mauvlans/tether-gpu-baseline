@@ -1,0 +1,12 @@
+<Results>
+  <System><ComputerName>fixture</ComputerName></System>
+  <TimeSpan>
+    <TestTimeSeconds>10.00</TestTimeSeconds>
+    <Thread><Id>0</Id><Target><Path>x</Path><ReadBytes>245760000</ReadBytes><ReadCount>60000</ReadCount><WriteBytes>81920000</WriteBytes><WriteCount>20000</WriteCount></Target></Thread>
+    <Latency>
+      <AverageTotalMilliseconds>3.900</AverageTotalMilliseconds>
+      <Bucket><Percentile>95</Percentile><TotalMilliseconds>8.100</TotalMilliseconds></Bucket>
+      <Bucket><Percentile>99</Percentile><TotalMilliseconds>11.250</TotalMilliseconds></Bucket>
+    </Latency>
+  </TimeSpan>
+</Results>

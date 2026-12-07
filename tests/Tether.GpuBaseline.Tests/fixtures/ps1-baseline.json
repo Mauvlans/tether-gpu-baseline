@@ -1,0 +1,26 @@
+{
+  "schema": "gpu-baseline/1",
+  "label": "PC01",
+  "profile": "Standard",
+  "startedUtc": "2026-11-20T21:02:11.1234567Z",
+  "inventory": {
+    "computer": "PC01", "platform": "Windows 365", "azureVmSize": null, "os": "Microsoft Windows 11 Enterprise 10.0.26100",
+    "cpu": "AMD EPYC 74F3", "logicalCpus": 16, "ramGB": 110.0,
+    "gpus": [ { "name": "NVIDIA A10-8Q", "driver": "32.0.15.5362", "driverDate": "20251001000000.000000-000", "status": "OK" } ],
+    "nvidiaSmi": "NVIDIA A10-8Q, 553.62, 8192 MiB", "sessionName": "RDP-Tcp#3"
+  },
+  "rdpConfig": { "bEnumerateHWBeforeSW": 1, "AVC444ModePreferred": null, "AVCHardwareEncodePreferred": null, "fEnableRemoteFXAdvancedRemoteApp": null, "MaxCompressionLevel": null },
+  "findings": [ { "status": "WARN", "area": "RDP", "message": "Hardware H.264 encode not configured", "fix": "Enable ..." } ],
+  "benchmarks": {
+    "storage": {
+      "Random 4K 70/30 R/W QD32": { "iops": 7940, "MBps": 31.0, "avgLatencyMs": 3.9, "p99LatencyMs": 11.0 },
+      "Sequential 1M read": { "iops": 412, "MBps": 412.1, "avgLatencyMs": 19.4, "p99LatencyMs": 40.2 }
+    },
+    "blender": { "OPTIX/monster": { "samplesPerMinute": 1412.37, "device": "NVIDIA A10-8Q" }, "OPTIX/total": { "samplesPerMinute": 1412.37 } },
+    "blenderVersion": "5.3.0"
+  },
+  "telemetry": {
+    "idle": { "\\RemoteFX Network(session)\\Current UDP RTT": { "avg": 18.0, "p95": 21.0, "max": 25.0, "samples": 60 } }
+  },
+  "finishedUtc": "2026-11-20T21:12:00.0000000Z"
+}

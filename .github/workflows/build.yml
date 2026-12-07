@@ -1,0 +1,25 @@
+name: build
+on: { push: { branches: [main] }, pull_request: {}, workflow_dispatch: {} }
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with: { global-json-file: global.json }
+      - run: dotnet test tests/Tether.GpuBaseline.Tests -c Release
+      - run: dotnet publish src/Tether.GpuBaseline.App -c Release -o out/publish
+      - name: GUI smoke test (opens the real window)
+        shell: pwsh
+        run: |
+          $env:SMOKE_SHOTS = "$PWD/out/shots"
+          $p = Start-Process out/publish/TetherGpuBaseline.exe -ArgumentList '--smoke' -PassThru -Wait
+          $log = "$env:LOCALAPPDATA/TetherGpuBaseline/crash.log"
+          if (Test-Path $log) { Get-Content $log }
+          "exit code: $($p.ExitCode)"
+          if ($p.ExitCode -ne 0) { exit 1 }
+      - uses: actions/upload-artifact@v4
+        with: { name: TetherGpuBaseline-win-x64, path: out/publish/TetherGpuBaseline.exe }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: smoke-screenshots, path: out/shots }

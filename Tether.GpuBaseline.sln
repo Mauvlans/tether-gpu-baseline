@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{DBEA87AB-1134-43E9-80DD-6671E3938E24}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tether.GpuBaseline.Core", "src\Tether.GpuBaseline.Core\Tether.GpuBaseline.Core.csproj", "{AD0C2360-D892-4302-9F55-942EAEC04872}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{477719D8-C791-4CCB-B102-5CE0B6F06CB8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tether.GpuBaseline.Tests", "tests\Tether.GpuBaseline.Tests\Tether.GpuBaseline.Tests.csproj", "{C1820447-6521-4573-9070-DDE9CA1B40B9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tether.GpuBaseline.App", "src\Tether.GpuBaseline.App\Tether.GpuBaseline.App.csproj", "{CAF5D7B6-EBE9-4A2C-AFC8-5D21BE3D9138}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AD0C2360-D892-4302-9F55-942EAEC04872}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AD0C2360-D892-4302-9F55-942EAEC04872}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AD0C2360-D892-4302-9F55-942EAEC04872}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AD0C2360-D892-4302-9F55-942EAEC04872}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C1820447-6521-4573-9070-DDE9CA1B40B9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C1820447-6521-4573-9070-DDE9CA1B40B9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C1820447-6521-4573-9070-DDE9CA1B40B9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C1820447-6521-4573-9070-DDE9CA1B40B9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CAF5D7B6-EBE9-4A2C-AFC8-5D21BE3D9138}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CAF5D7B6-EBE9-4A2C-AFC8-5D21BE3D9138}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CAF5D7B6-EBE9-4A2C-AFC8-5D21BE3D9138}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CAF5D7B6-EBE9-4A2C-AFC8-5D21BE3D9138}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{AD0C2360-D892-4302-9F55-942EAEC04872} = {DBEA87AB-1134-43E9-80DD-6671E3938E24}
+		{C1820447-6521-4573-9070-DDE9CA1B40B9} = {477719D8-C791-4CCB-B102-5CE0B6F06CB8}
+		{CAF5D7B6-EBE9-4A2C-AFC8-5D21BE3D9138} = {DBEA87AB-1134-43E9-80DD-6671E3938E24}
+	EndGlobalSection
+EndGlobal

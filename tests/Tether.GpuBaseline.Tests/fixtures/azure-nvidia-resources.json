@@ -1,0 +1,482 @@
+{
+  "OS" : [
+    {
+      "Comment" : "Latest driver version is at top of the list and pointed to by the static FwLink. Maintain FwLinks for all files.",
+      "Name" : "Windows",
+      "Version" : [
+        {
+          "Name" : "2016/10",
+          "Driver" : [
+            {
+              "Type" : "CUDA",
+              "Version" : [
+                {
+                  "Num" : "560.94",
+                  "DirLink" : "https://download.microsoft.com/download/fb39e9e2-c1ac-4a8a-a6f9-1221c1ac840d/560.94-data-center-tesla-desktop-winserver-2022-dch-international.exe",
+                  "FwLink" : "https://go.microsoft.com/fwlink/?linkid=874179"
+                },
+                {
+                  "Num" : "529.19",
+                  "FwLink" : "https://download.microsoft.com/download/a/c/8/ac8f92af-8a95-41ee-aa64-a44d694ebbe6/529.19-data-center-tesla-desktop-winserver-2016-2019-2022-dch-international.exe"
+                },
+                {
+                  "Num" : "473.47",
+                  "FwLink" : "https://download.microsoft.com/download/a/c/a/aca6122c-3565-4f55-9d4d-56a1cecc6ba6/473.47-data-center-tesla-desktop-winserver-2019-2016-international.exe"
+                },
+                {
+                  "Num" : "451.82",
+                  "FwLink" : "https://download.microsoft.com/download/6/1/0/6102ece3-39ae-4a95-93c1-e76db97c4ed3/Tesla_Windows_451_82.exe"
+                },
+                {
+                  "Num" : "398.75",
+                  "FwLink" : "https://download.microsoft.com/download/C/F/3/CF3A81B4-9279-45DA-92D0-AF698537E917/398.75-tesla-desktop-winserver2016-international.exe"
+                },
+                {
+                  "Num" : "397.44",
+                  "FwLink" : "https://download.microsoft.com/download/2/2/4/224C672F-1AD7-46CF-A4B2-1E7EEAD87F05/397.44-tesla-desktop-winserver2016-international.exe"
+                },
+                {
+                  "Num" : "390.85",
+                  "DirLink" : "https://download.microsoft.com/download/D/8/4/D846AE1E-6565-4EC7-9C99-45FC839A7659/390.85-tesla-desktop-winserver2016-international.exe",
+                  "FwLink" : "https://go.microsoft.com/fwlink/?linkid=874802"
+                }
+              ]
+            },
+            {
+              "Type" : "GRID",
+              "Version" : [
+                {
+                  "Num": "596.86",
+                  "DirLink": "https://download.microsoft.com/download/0f21fd13-2390-4c79-876a-87ae3dc724c6/596.86_grid_win10_win11_server2022_server2025_dch_64bit_international_azure_swl.exe",
+                  "FwLink": "https://go.microsoft.com/fwlink/?linkid=874181",
+                  "vGPUVersion" :"20.2",
+                  "SupportedOSVersions" : "Windows Server 2022, Windows Server 2025, Windows 10 22H2, Windows 11 22H2, Windows 11 23H2, Windows 11 24H2, Windows 11 25H2"
+                },
+                {
+                  "Num": "582.78",
+                  "DirLink": "https://download.microsoft.com/download/29a0b851-7631-445b-b829-f4a03042bd1b/582.78_grid_win10_win11_server2019_server2022_dch_64bit_international_azure_swl.exe",
+                  "vGPUVersion" :"19.6",
+                  "SupportedOSVersions" : "Windows Server 2022, Windows Server 2025, Windows 10 22H2, Windows 11 22H2, Windows 11 23H2, Windows 11 24H2, Windows 11 25H2"
+                },
+                {
+                  "Num": "574.24",
+                  "DirLink": "https://download.microsoft.com/download/e9a86343-1981-4ac8-883a-49bf5e2c4d18/574.24_grid_win10_win11_server2022_dch_server2025_64bit_international_azure_swl.exe",
+                  "vGPUVersion" :"18.8",
+                  "SupportedOSVersions" : "Windows Server 2022, Windows Server 2025, Windows 10 22H2, Windows 11 24H2"
+                },
+                {
+                  "Num": "538.46",
+                  "DirLink": "https://download.microsoft.com/download/a/3/1/a3186ac9-1f9f-4351-a8e7-b5b34ea4e4ea/538.46_grid_win10_win11_server2019_server2022_dch_64bit_international_azure_swl.exe",
+                  "vGPUVersion" :"16.5",
+                  "SupportedOSVersions" : "Windows Server 2019, Windows Server 2022, Windows 10 22H2, Windows 11 23H2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Name" : "2012R2",
+          "Driver" : [
+            {
+              "Type" : "CUDA",
+              "Version" : [
+                {
+                  "Num" : "398.75",
+                  "DirLink" : "https://download.microsoft.com/download/4/4/5/445A0DF6-CC60-41BA-8F7C-FB682DBF0C15/398.75-tesla-desktop-winserver2008-2012r2-64bit-international.exe",
+                  "FwLink" : "https://go.microsoft.com/fwlink/?linkid=874182"
+                },
+                {
+                  "Num" : "397.44",
+                  "FwLink" : "https://download.microsoft.com/download/7/C/2/7C269BB3-6980-4B1A-9C9C-9A7DBEEFA788/397.44-tesla-desktop-winserver2008-2012r2-64bit-international.exe"
+                },
+                {
+                  "Num" : "390.85",
+                  "DirLink" : "https://download.microsoft.com/download/8/2/E/82ED8378-A45C-49EA-96BE-1F535A4864F9/390.85-tesla-desktop-winserver2008-2012r2-64bit-international.exe",
+                  "FwLink" : "https://go.microsoft.com/fwlink/?linkid=874808"
+                }
+              ]
+            },
+            {
+              "Type" : "GRID",
+              "Version" : [
+              ]
+            }
+          ]
+        }
+      ],
+      "Certificate" : {
+        "Expiration" : "7/26/2018",
+        "DirLink" : "https://download.microsoft.com/download/7/1/F/71FB7755-D899-4FD9-AC05-2216EE8102AC/nvidia.cer",
+        "FwLink" : "https://go.microsoft.com/fwlink/?linkid=871664"
+      }
+    },
+    {
+      "Comment" : "Latest driver version is at top of the list and pointed to by the static FwLink. Maintain FwLinks for all files.",
+      "Name" : "Linux",
+      "Version" : [
+        {
+          "Name" : "Ubuntu",
+          "Version" : "22.x",
+          "Driver" : [
+            {
+              "Type" : "CUDA",
+              "Version" : [
+                {
+                  "Num" : "12.8",
+                  "RepoUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/",
+                  "PinUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/cuda-ubuntu2204.pin",
+                  "InstallMethod" : 1
+                },
+                {
+                  "Num" : "12.2",
+                  "RepoUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/",
+                  "PinUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/cuda-ubuntu2204.pin",
+                  "InstallMethod" : 1
+                },
+                {
+                  "Num" : "12.1",
+                  "RepoUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/",
+                  "PinUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/cuda-ubuntu2204.pin",
+                  "InstallMethod" : 1
+                },
+                {
+                  "Num" : "12.0",
+                  "RepoUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/",
+                  "PinUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/cuda-ubuntu2204.pin",
+                  "InstallMethod" : 1
+                }
+              ]
+            },
+            {
+              "Type" : "GRID",
+              "Version" : [
+                {
+                  "Num": "595.91.07",
+                  "DirLink": "https://download.microsoft.com/download/a7cb6d36-3bbc-43d6-9e88-e0842e6f9ab9/NVIDIA-Linux-x86_64-595.91.07-grid-azure.run",
+                  "FwLink": "https://go.microsoft.com/fwlink/?linkid=874272",
+                  "vGPUVersion" :"20.2",
+                  "SupportedOSVersions" : "Ubuntu 20.04 LTS, 22.04 LTS, 24.04 LTS, 26.04 LTS, Red Hat Enterprise Linux 8.10, 9.4, 9.6, 9.8"
+                },
+                {
+                  "Num": "580.178.04",
+                  "DirLink": "https://download.microsoft.com/download/4efc1974-7b6f-431f-ab2d-b8d99bb8a512/NVIDIA-Linux-x86_64-580.178.04-grid-azure.run",
+                  "vGPUVersion" :"19.6",
+                  "SupportedOSVersions" : "Ubuntu 20.04 LTS, 22.04 LTS, 24.04 LTS, 26.04 LTS, Red Hat Enterprise Linux 8.10, 9.4, 9.6, 9.8"
+                },
+                {
+                  "Num": "570.237",
+                  "DirLink": "https://download.microsoft.com/download/5e213ec5-834f-4b0a-87f7-772751353b06/NVIDIA-Linux-x86_64-570.237-grid-azure.run",
+                  "vGPUVersion" :"18.8",
+                  "SupportedOSVersions" : "Ubuntu 20.04 LTS, 22.04 LTS, 24.04 LTS, 26.04 LTS, Red Hat Enterprise Linux 8.10, 9.4, 9.6, 9.7"
+                },
+                {
+                  "Num": "535.161",
+                  "DirLink": "https://download.microsoft.com/download/8/d/a/8da4fb8e-3a9b-4e6a-bc9a-72ff64d7a13c/NVIDIA-Linux-x86_64-535.161.08-grid-azure.run",
+                  "vGPUVersion" :"16.5",
+                  "SupportedOSVersions" : "Ubuntu 20.04 LTS, Red Hat Enterprise Linux 8.6, 8.8, 8.9 "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Name" : "RHEL/CentOS",
+          "Version" : "7.x",
+          "Driver" : [
+            {
+              "Type" : "CUDA",
+              "Version" : [
+                {
+                  "Num" : "10.0.130",
+                  "DirLink" : "https://download.microsoft.com/download/9/3/5/9356AEC3-D562-4E16-BF7A-4369980CB0D5/cuda-repo-rhel7-10.0.130-1.x86_64.rpm",
+                  "FwLink" : "https://go.microsoft.com/fwlink/?linkid=874273",
+                  "RepoUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/rhel7/x86_64/cuda-rhel7.repo",
+                  "DKMSUrl" : "https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm",
+                  "InstallMethod" : 0
+                },
+                {
+                  "Num" : "9.2.88",
+                  "FwLink" : "https://download.microsoft.com/download/F/F/A/FFAC979D-AD9C-4684-A6CE-C92BB9372A3B/cuda-repo-rhel7-9.2.88-1.x86_64.rpm",
+                  "RepoUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/rhel7/x86_64/cuda-rhel7.repo",
+                  "DKMSUrl" : "https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm",
+                  "InstallMethod" : 0
+                },
+                {
+                  "Num" : "9.1.85",
+                  "DirLink" : "https://download.microsoft.com/download/F/F/A/FFAC979D-AD9C-4684-A6CE-C92BB9372A3B/cuda-repo-rhel7-9.1.85-1.x86_64.rpm",
+                  "FwLink" : "https://go.microsoft.com/fwlink/?linkid=874833",
+                  "RepoUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/rhel7/x86_64/cuda-rhel7.repo",
+                  "DKMSUrl" : "https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm",
+                  "InstallMethod" : 0
+                }
+              ]
+            },
+            {
+              "Type" : "GRID",
+              "Version" : [                
+                {
+                  "Num": "535.161",
+                  "FwLink": "https://download.microsoft.com/download/8/d/a/8da4fb8e-3a9b-4e6a-bc9a-72ff64d7a13c/NVIDIA-Linux-x86_64-535.161.08-grid-azure.run",
+                  "vGPUVersion" :"16.5",
+                  "SupportedOSVersions" : "Ubuntu 20.04 LTS, Red Hat Enterprise Linux 8.6, 8.8, 8.9 "
+                }
+              ]
+            },
+            {
+              "Type" : "CUDA with last supported Nvidia driver",
+              "Version" : [
+                {
+                  "Comment" : "For NCv1 series / Tesla K80 GPUs",
+                  "SkuRegEx" : "(nc[0-9]+r?(_promo)?)$",
+                  "Num" : "10.0.130",
+                  "DirLink" : "https://download.microsoft.com/download/9/3/5/9356AEC3-D562-4E16-BF7A-4369980CB0D5/cuda-repo-rhel7-10.0.130-1.x86_64.rpm",
+                  "FwLink" : "https://go.microsoft.com/fwlink/?linkid=874273",
+                  "DriverVersion" : "470.82.01",
+                  "DriverDirLink" : "https://download.microsoft.com/download/d/9/1/d9199489-e041-4019-a558-59fc58571a9f/nvidia-driver-local-repo-rhel7-470.82.01-1.0-1.x86_64.rpm",
+                  "DriverFwLink" : "https://go.microsoft.com/fwlink/?linkid=2180349",
+                  "RepoUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/rhel7/x86_64/cuda-rhel7.repo",
+                  "DKMSUrl" : "https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm",
+                  "InstallMethod" : 0
+                }
+              ]
+            }
+          ],
+          "DKMS" : {
+            "FwLink" : "https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm"
+          },
+          "LIS" : {
+            "LatestKernel" : "3.10.0-1062.9.1.el7",
+            "FwLink" : "https://aka.ms/lis"
+          }
+        },
+        {
+          "Name" : "RHEL/CentOS",
+          "Version" : "8.x",
+          "Driver" : [
+            {
+              "Type" : "CUDA",
+              "Version" : [
+                {
+                  "Num" : "11.1",
+                  "RepoUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/rhel8/x86_64/cuda-rhel8.repo",
+                  "DKMSUrl" : "https://dl.fedoraproject.org/pub/epel/epel-release-latest-8.noarch.rpm",
+                  "InstallMethod" : 2
+                },
+                {
+                  "Num" : "11.0",
+                  "RepoUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/rhel8/x86_64/cuda-rhel8.repo",
+                  "DKMSUrl" : "https://dl.fedoraproject.org/pub/epel/epel-release-latest-8.noarch.rpm",
+                  "InstallMethod" : 2
+                }
+              ]
+            },
+            {
+              "Type" : "GRID",
+              "Version" : [
+                {
+                  "Num": "595.91.07",
+                  "DirLink": "https://download.microsoft.com/download/a7cb6d36-3bbc-43d6-9e88-e0842e6f9ab9/NVIDIA-Linux-x86_64-595.91.07-grid-azure.run",
+                  "FwLink": "https://go.microsoft.com/fwlink/?linkid=874272",
+                  "vGPUVersion" :"20.2",
+                  "SupportedOSVersions" : "Ubuntu 20.04 LTS, 22.04 LTS, 24.04 LTS, 26.04 LTS, Red Hat Enterprise Linux 8.10, 9.4, 9.6, 9.8"
+                },
+                {
+                  "Num": "580.178.04",
+                  "DirLink": "https://download.microsoft.com/download/4efc1974-7b6f-431f-ab2d-b8d99bb8a512/NVIDIA-Linux-x86_64-580.178.04-grid-azure.run",
+                  "vGPUVersion" :"19.6",
+                  "SupportedOSVersions" : "Ubuntu 20.04 LTS, 22.04 LTS, 24.04 LTS, 26.04 LTS, Red Hat Enterprise Linux 8.10, 9.4, 9.6, 9.8"
+                },
+                {
+                  "Num": "570.237",
+                  "DirLink": "https://download.microsoft.com/download/5e213ec5-834f-4b0a-87f7-772751353b06/NVIDIA-Linux-x86_64-570.237-grid-azure.run",
+                  "vGPUVersion" :"18.8",
+                  "SupportedOSVersions" : "Ubuntu 20.04 LTS, 22.04 LTS, 24.04 LTS, 26.04 LTS, Red Hat Enterprise Linux 8.10, 9.4, 9.6, 9.7"
+                },
+                {
+                  "Num": "535.161",
+                  "DirLink": "https://download.microsoft.com/download/8/d/a/8da4fb8e-3a9b-4e6a-bc9a-72ff64d7a13c/NVIDIA-Linux-x86_64-535.161.08-grid-azure.run",
+                  "vGPUVersion" :"16.5",
+                  "SupportedOSVersions" : "Ubuntu 20.04 LTS, Red Hat Enterprise Linux 8.6, 8.8, 8.9 "
+                }
+              ]
+            },
+            {
+              "Type" : "CUDA with last supported Nvidia driver",
+              "Version" : [
+                {
+                  "Comment" : "For NCv1 series / Tesla K80 GPUs",
+                  "SkuRegEx" : "(nc[0-9]+r?(_promo)?)$",
+                  "Num" : "11.1",
+                  "RepoUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/rhel8/x86_64/cuda-rhel8.repo",
+                  "DKMSUrl" : "https://dl.fedoraproject.org/pub/epel/epel-release-latest-8.noarch.rpm",
+                  "DriverVersion" : "470",
+                  "InstallMethod" : 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Name" : "Ubuntu",
+          "Version" : "18.x",
+          "Driver" : [
+            {
+              "Type" : "CUDA",
+              "Version" : [
+                {
+                  "Num" : "12.1",
+                  "RepoUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64/",
+                  "PinUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64/cuda-ubuntu1804.pin",
+                  "InstallMethod" : 1
+                },
+                {
+                  "Num" : "12.0",
+                  "RepoUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64/",
+                  "PinUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64/cuda-ubuntu1804.pin",
+                  "InstallMethod" : 1
+                },
+                {
+                  "Num" : "11.1",
+                  "RepoUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64/",
+                  "PinUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64/cuda-ubuntu1804.pin",
+                  "InstallMethod" : 1
+                },
+                {
+                  "Num" : "11.0",
+                  "RepoUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64/",
+                  "PinUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64/cuda-ubuntu1804.pin",
+                  "InstallMethod" : 1
+                },
+                {
+                  "Num" : "10.0.130",
+                  "DirLink" : "https://download.microsoft.com/download/9/3/5/9356AEC3-D562-4E16-BF7A-4369980CB0D5/cuda-repo-ubuntu1604_10.0.130-1_amd64.deb",
+                  "FwLink" : "https://go.microsoft.com/fwlink/?linkid=874271",
+                  "InstallMethod" : 0
+                }
+              ]
+            },
+            {
+              "Type" : "GRID",
+              "Version" : [
+                {
+                  "Num": "535.161",
+                  "FwLink": "https://download.microsoft.com/download/8/d/a/8da4fb8e-3a9b-4e6a-bc9a-72ff64d7a13c/NVIDIA-Linux-x86_64-535.161.08-grid-azure.run",
+                  "vGPUVersion" :"16.5",
+                  "SupportedOSVersions" : "Ubuntu 20.04 LTS, Red Hat Enterprise Linux 8.6, 8.8, 8.9 "
+                }
+              ]
+            },
+            {
+              "Type" : "CUDA with last supported Nvidia driver",
+              "Version" : [
+                {
+                  "Comment" : "For NCv1 series / Tesla K80 GPUs",
+                  "SkuRegEx" : "(nc[0-9]+r?(_promo)?)$",
+                  "Num" : "11.1",
+                  "RepoUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64/",
+                  "PinUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64/cuda-ubuntu1804.pin",
+                  "DriverVersion" : "470",
+                  "InstallMethod" : 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Name" : "Ubuntu",
+          "Version" : "20.x",
+          "Driver" : [
+            {
+              "Type" : "CUDA",
+              "Version" : [
+                {
+                  "Num" : "12.2",
+                  "RepoUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2004/x86_64/",
+                  "PinUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2004/x86_64/cuda-ubuntu2004.pin",
+                  "InstallMethod" : 1
+                },
+                {
+                  "Num" : "12.1",
+                  "RepoUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2004/x86_64/",
+                  "PinUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2004/x86_64/cuda-ubuntu2004.pin",
+                  "InstallMethod" : 1
+                },
+                {
+                  "Num" : "12.0",
+                  "RepoUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2004/x86_64/",
+                  "PinUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2004/x86_64/cuda-ubuntu2004.pin",
+                  "InstallMethod" : 1
+                },
+                {
+                  "Num" : "11.1",
+                  "RepoUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2004/x86_64/",
+                  "PinUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2004/x86_64/cuda-ubuntu2004.pin",
+                  "InstallMethod" : 1
+                },
+                {
+                  "Num" : "11.0",
+                  "RepoUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2004/x86_64/",
+                  "PinUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2004/x86_64/cuda-ubuntu2004.pin",
+                  "InstallMethod" : 1
+                }
+              ]
+            },
+            {
+              "Type" : "GRID",
+              "Version" : [
+                {
+                  "Num": "595.91.07",
+                  "DirLink": "https://download.microsoft.com/download/a7cb6d36-3bbc-43d6-9e88-e0842e6f9ab9/NVIDIA-Linux-x86_64-595.91.07-grid-azure.run",
+                  "FwLink": "https://go.microsoft.com/fwlink/?linkid=874272",
+                  "vGPUVersion" :"20.2",
+                  "SupportedOSVersions" : "Ubuntu 20.04 LTS, 22.04 LTS, 24.04 LTS, 26.04 LTS, Red Hat Enterprise Linux 8.10, 9.4, 9.6, 9.8"
+                },
+                {
+                  "Num": "580.178.04",
+                  "DirLink": "https://download.microsoft.com/download/4efc1974-7b6f-431f-ab2d-b8d99bb8a512/NVIDIA-Linux-x86_64-580.178.04-grid-azure.run",
+                  "vGPUVersion" :"19.6",
+                  "SupportedOSVersions" : "Ubuntu 20.04 LTS, 22.04 LTS, 24.04 LTS, 26.04 LTS, Red Hat Enterprise Linux 8.10, 9.4, 9.6, 9.8"
+                },
+                {
+                  "Num": "570.237",
+                  "DirLink": "https://download.microsoft.com/download/5e213ec5-834f-4b0a-87f7-772751353b06/NVIDIA-Linux-x86_64-570.237-grid-azure.run",
+                  "vGPUVersion" :"18.8",
+                  "SupportedOSVersions" : "Ubuntu 20.04 LTS, 22.04 LTS, 24.04 LTS, 26.04 LTS, Red Hat Enterprise Linux 8.10, 9.4, 9.6, 9.7"
+                },
+                {
+                  "Num": "535.161",
+                  "DirLink": "https://download.microsoft.com/download/8/d/a/8da4fb8e-3a9b-4e6a-bc9a-72ff64d7a13c/NVIDIA-Linux-x86_64-535.161.08-grid-azure.run",
+                  "vGPUVersion" :"16.5",
+                  "SupportedOSVersions" : "Ubuntu 20.04 LTS, Red Hat Enterprise Linux 8.6, 8.8, 8.9 "
+                }
+              ]
+            },
+            {
+              "Type" : "CUDA with last supported Nvidia driver",
+              "Version" : [
+                {
+                  "Comment" : "For NCv1 series / Tesla K80 GPUs",
+                  "SkuRegEx" : "(nc[0-9]+r?(_promo)?)$",
+                  "Num" : "11.1",
+                  "RepoUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64/",
+                  "PinUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64/cuda-ubuntu1804.pin",
+                  "DriverVersion" : "470",
+                  "InstallMethod" : 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "PublicKey" : {
+        "FwLink" : "https://download.microsoft.com/download/f/4/7/f472d46c-1bc2-49dc-b43b-c803ce3e2f1d/3bf863cc.pub",
+        "BaseUrl" : "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2004/x86_64/",
+        "KeyRing" : "cuda-keyring_1.0-1_all.deb"
+      }
+    }
+  ],
+  "EULA" : {
+    "DirLink" : "https://nvidiadrivereula.azurewebsites.net/NvidiaDriverEULA.htm",
+    "FwLink" : "https://go.microsoft.com/fwlink/?linkid=874330"
+  }
+}
