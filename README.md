@@ -8,6 +8,13 @@ It runs real workloads, captures RDP and GPU counters while they run, checks the
 
 > Status: **alpha**. The EXE is **unsigned**, so SmartScreen will warn you. Tested on Windows 365 NV12ads/NV18ads/NV36ads A10 v5 Cloud PCs. Not yet tested: Apply/Revert of codec settings on real hardware, and AVD multi-session hosts.
 
+## Screenshots
+
+Report from a real run on a GPU Max Cloud PC (light theme) and a GPU Super Cloud PC (dark theme follows Windows):
+
+![Report, GPU Max](docs/screenshots/report-max.png)
+![Report, GPU Super, dark](docs/screenshots/report-super-dark.png)
+
 ## What it measures
 
 | Area | How |
